@@ -1,5 +1,6 @@
 import { Routes } from '@angular/router';
 
+<<<<<<< HEAD
 import { Home } from './components/home/home';
 import { Login } from './components/login/login';
 import { Register } from './components/register/register';
@@ -22,3 +23,6 @@ export const routes: Routes = [
   { path: 'orders', component: Orders }
 
 ];
+=======
+export const routes: Routes = [];
+>>>>>>> 8b274f79ed19fb4e8eadb0d54198a05f456a179a

@@ -17,7 +17,10 @@
     "@angular/forms": "^21.2.0",
     "@angular/platform-browser": "^21.2.0",
     "@angular/router": "^21.2.0",
+<<<<<<< HEAD
     "bootstrap": "^5.3.8",
+=======
+>>>>>>> 8b274f79ed19fb4e8eadb0d54198a05f456a179a
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0"
   },
@@ -30,4 +33,8 @@
     "typescript": "~5.9.2",
     "vitest": "^4.0.8"
   }
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> 8b274f79ed19fb4e8eadb0d54198a05f456a179a
