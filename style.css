@@ -1,0 +1,136 @@
+body{
+margin:0;
+font-family:Arial;
+}
+
+/* NAVBAR */
+
+.navbar{
+background:#1e293b;
+padding:15px;
+}
+
+.navbar ul{
+display:flex;
+justify-content:center;
+list-style:none;
+margin:0;
+padding:0;
+}
+
+.navbar ul li{
+margin:0 20px;
+}
+
+.navbar ul li a{
+text-decoration:none;
+color:white;
+font-size:18px;
+}
+
+.navbar ul li a:hover{
+color:#38bdf8;
+}
+
+
+/* HOME PAGE */
+
+.homePage{
+background:linear-gradient(120deg,#0ea5e9,#6366f1);
+color:white;
+text-align:center;
+padding:120px;
+}
+
+.homeContent{
+max-width:600px;
+margin:auto;
+}
+
+
+/* ADDRESS PAGE */
+
+.addressPage{
+background:#f1f5f9;
+}
+
+.card{
+width:350px;
+margin:120px auto;
+background:white;
+padding:40px;
+border-radius:10px;
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+text-align:center;
+}
+
+
+/* FAMILY PAGE */
+
+.familyPage{
+background:#eef2ff;
+text-align:center;
+}
+
+table{
+margin:auto;
+border-collapse:collapse;
+background:white;
+}
+
+th,td{
+padding:12px 20px;
+border:1px solid #ccc;
+}
+
+.title{
+text-align:center;
+margin-top:40px;
+}
+
+
+/* HOBBIES PAGE */
+
+.hobbiesPage{
+background:#ecfeff;
+text-align:center;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(2,200px);
+gap:20px;
+justify-content:center;
+margin-top:40px;
+}
+
+.box{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 10px rgba(0,0,0,0.1);
+}
+
+.box:hover {
+	box-shadow: 0 10px 20px rgba(14,165,233,0.3), 0 2px 8px rgba(99,102,241,0.15);
+	transition: box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+
+/* SCHOOL PAGE */
+
+.schoolPage{
+background:#fef9c3;
+padding:40px;
+}
+
+.timeline{
+border-left:4px solid black;
+margin-left:50px;
+padding-left:20px;
+}
+
+.event{
+margin:20px 0;
+}
